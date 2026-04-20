@@ -1,0 +1,40 @@
+# .dockerignore
+# These files will NOT be copied into the Docker image
+# Think of it like .gitignore but for Docker
+
+# Python cache files (not needed in container)
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environment (we install fresh in Docker)
+venv/
+env/
+.env/
+.venv/
+
+# Log files (container creates its own)
+logs/
+*.log
+
+# Git files (not needed in container)
+.git/
+.gitignore
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker files themselves (not needed inside container)
+Dockerfile*
+docker-compose*
+
+# README
+README.md

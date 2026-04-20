@@ -1,0 +1,6 @@
+# requirements.txt
+# We only use standard library, so this is minimal
+# But we include it to show best practices
+
+# No external dependencies needed for this simple app
+# The file exists to demonstrate proper Python packaging
